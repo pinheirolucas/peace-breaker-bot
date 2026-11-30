@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "policies": [
+    { "action": "tool.use", "resource": "shell:go run *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:make run *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:./bin/peace-breaker-bot *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:bin/peace-breaker-bot *", "effect": "deny" },
+    { "action": "tool.use", "resource": "read:*.peace-breaker-bot.yaml", "effect": "deny" },
+    { "action": "tool.use", "resource": "edit:*.peace-breaker-bot.yaml", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:git push --force *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:git push -f *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:git push --force-with-lease *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:git tag *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:gh workflow run *", "effect": "deny" },
+    { "action": "tool.use", "resource": "shell:gh release *", "effect": "deny" }
+  ]
+}
