@@ -32,6 +32,7 @@ the Electron/React app in `../peace-breaker-bot-desktop`.
 - Drift tests: `pkg/server/spec_test.go` (routes, operations and labels ↔ openapi.yaml and catalogs),
   `cmd/docs_test.go` (flags ↔ sample config and README), `pkg/bot/docs_test.go` (commands ↔ help, README).
 - `.claude/settings.json` denies running the bot, force-push, tags and release workflows.
+- `opencode.json` repeats those denies as OpenCode policies; change both together.
 
 ## Contract with the desktop app
 
